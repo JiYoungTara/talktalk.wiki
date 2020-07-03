@@ -23,3 +23,18 @@ cmder를 여러개 띄울 수 있는 것도 신기. 하나의 창에서 왼쪽 �
 
 
 ''' 아,, 모르겟다..ㅠㅠㅠ AppInsightor 도 설치하고,, 어제는 NetFunnel도 설치해봤는데.,,, 뭐가 몬지 모르겟다.. ㅠㅠ 일단 appinsightor는 어렵다..ㅠㅠㅠ '''
+
+
+### yum update 실패로 인한 (제일 시간을 많이 쏟았던) :  리눅스 IP 설정/ 변경
+ - /etc/sysconfig/network-scripts
+-> ifcfg-ens33
+-> vi /etc/sysconfig/network-scripts/ifcfg-ens33
+-> BOOTPROTO=none | ONBOOT=yes | IPADDR=192.168.100.80 | GATEWAY=
+
+그래도 안됐다... 몇 시간 하는데도 제자리.. 결국... 다른 분들의 이야기에 의해서 접었다......;;;; 
+
+yum clean all 도 해보고, systemctl stop NetworkManager 도 해보고, systemctl start NetworkManger도 해봤지만 모두 소용없음.
+
+### rm | cat | more | tail 도 사용해봄 
+
+
