@@ -16,7 +16,8 @@
  4. define() 함수로 배열의 모듈들을 불러오고, 내장함수의 리턴값으로 app.config 함수를 사용해서 $routeProvider.when('address','.html','controller') 함수로 ng-view  값에 해당값을 넣음   
  4-1. 모듈을 불러올 때 app.js에서 리턴값으로 보낸 app 값을 내장함수의 파라미터로 전달.   
  4-2. app.config (function($httpProvider){ $httpProvider.defualts.headers.get = {}; } ) 를 이용해서 routProvider.when 값들을 사용해서 ng-view 에 넣음
-```define(['app','route_config'] ,    
+```
+define(['app','route_config'] ,    
     function(app, routeConfig){     
         return app.config(function($routeProvider){     
             $routeProvider.when('/login', routeConfig.config(
