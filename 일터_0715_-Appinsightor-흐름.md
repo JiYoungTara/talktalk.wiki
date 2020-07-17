@@ -4,7 +4,7 @@
 
 ### main.js
  2. requirejs.config({ baseUrl : "js" , path : { jquery : ../lib/jquery , angualr : ../lib/angular  .....} }) 통해서 baseUrl | path를 지정.   
- 2-1.  requirejs ([ 'juery', 'angular', ***'app',*** ***'routes'***] , function (text, $, angualr){ $(document).ready(function(){ angualr.bootstrap(document, ['myApp']); }); }  
+ 2-1.  requirejs ([ 'juery', 'angular', ***'app',*** ***'routes'***] , function (text, $, angualr){ $(document).ready(function(){ angualr.bootstrap(document, ['myApp']); };} ]  
  2-2. requirejs 의 배열들의 모듈을 로드하고 콜백함수를 실행시킨다.  
 
 ### app.js   
