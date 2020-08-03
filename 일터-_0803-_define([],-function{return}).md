@@ -57,4 +57,6 @@ define(['a2js', 'NSProxy'],
 var a2js = function(){ 
        return this;
 }
+
+a2js.prototype = {}
 ```
