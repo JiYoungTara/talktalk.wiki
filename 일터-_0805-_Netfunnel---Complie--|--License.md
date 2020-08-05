@@ -28,5 +28,5 @@
  13. input command : n ( new)  해서 위와같이 똑같이 작성  -> 두번째 service 생성한 것 
  14. input command : s (save)를 하고 q (quit)을 하면 내가 n (new)를 통해 만든 서비스 갯수가 추가된 라이센스를 만들 수 있음
 - netfunnle 폴더 안에 test.license 파일이 생성된다. 
-- mv test.license conf 명령어를 사용해서 conf 폴더로 이 파일을 이동시킨다.
-- vi netfunnel.ts.properties  를 이용해서 편집기에 들어가서 netfunnle.ts.license.file = conf/test.license  -> 라이센스 파일을 conf에 있는 test.license로 사용하겠다고 지정
+- mv pjy.license conf 명령어를 사용해서 conf 폴더로 이 파일을 이동시킨다.
+- vi netfunnel.ts.properties  를 이용해서 편집기에 들어가서 netfunnle.ts.license.file = conf/pjy.license  -> 라이센스 파일을 conf에 있는 pjy.license로 사용하겠다고 지정
